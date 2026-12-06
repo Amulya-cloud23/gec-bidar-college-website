@@ -1,0 +1,6 @@
+{
+  "name": "Government Engineering College, Bidar",
+  "description": "Official portal for Government Engineering College Bidar, Mailoor, Bidar, Karnataka. Affiliated to VTU Belagavi, Approved by AICTE, KEA Code E292.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
